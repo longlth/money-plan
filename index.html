@@ -451,20 +451,12 @@
 
         // Environment globals
         const appId = typeof __app_id !== 'undefined' ? __app_id : 'family-expense-app';
-        // const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
 
-        let db, auth; // app
+        let app, db, auth;
         let currentUser = null;
         let useFirestore = false;
 
-        // Import the functions you need from the SDKs you need
-        import { initializeApp } from "firebase/app";
-        import { getAnalytics } from "firebase/analytics";
-        // TODO: Add SDKs for Firebase products that you want to use
-        // https://firebase.google.com/docs/web/setup#available-libraries
-
-        // Your web app's Firebase configuration
-        // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+        // Firebase configuration (money-plan-13ded)
         const firebaseConfig = {
             apiKey: "AIzaSyAYgVjYxoh8RlsIO8SQGphTVUDcPRJ4ZKw",
             authDomain: "money-plan-13ded.firebaseapp.com",
@@ -474,10 +466,6 @@
             appId: "1:551011447593:web:eaf5d79077c1dd55b83d38",
             measurementId: "G-67MWCNY7TJ"
         };
-
-        // Initialize Firebase
-        const app = initializeApp(firebaseConfig);
-        const analytics = getAnalytics(app);
 
         // App State
         const CATEGORIES = [
